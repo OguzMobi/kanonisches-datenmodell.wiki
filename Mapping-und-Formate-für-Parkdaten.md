@@ -12,7 +12,7 @@
 ### 🔹description
 Dieses Feld ist **optional**.  
 Es darf **nur gesetzt werden, wenn wirklich informative Ergänzungen** zum Datensatz vorhanden sind.  
-`description` darf **nicht redundant** zu `name` sein (also **kein** `{"description": "Parkhaus Aegidii"}` wenn `name = "Parkhaus Aegidii"`).
+`description` darf **nicht redundant** zu `name` oder anderen Feldern sein (also **kein** `{"description": "Parkhaus Aegidii"}` wenn `name = "Parkhaus Aegidii"`).
 
 **Typ:** `String`
 
