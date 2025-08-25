@@ -80,3 +80,38 @@ Es dient als **eindeutiger Schlüssel** für den Datensatz und ermöglicht die *
 {"externalId": null}
 ```
 ---
+### 🔹externalVersion  
+
+Dieses Feld ist **optional**.  
+Es dient zur **Versionierung des externen Datensatzes** (z. B. wenn ein Importer oder die Quellschnittstelle für denselben Datensatz eine neue Version liefert). 
+
+**Typ:** `String` 
+
+**Beispiele:**  
+```json
+{"externalVersion": "2025-01-15T12:00:00Z"}
+```
+```json
+{"externalVersion": "v2"}
+```
+```json
+{"externalVersion": null}
+```
+---
+### 🔹type  
+
+**Typ:** `Enum`  
+
+Dieses Feld beschreibt die **Art der Parkfläche** und dient zur Klassifikation. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt, ansonsten bleibt es `null`. Die möglichen Werte sind standardisiert und stammen aus einem festgelegten Enum (z. B. `"ON_STREET"`, `"CAR_PARK"`, `"OFF_STREET_PARKING_GROUND"`). Der Wert muss **eindeutig zur Parkplatzart passen** und darf nicht frei erfunden werden. Für genauere Kategorisierung siehe Kapitel "Kategorisierung der Parkplatz- Arten"  
+
+**Beispiele:**  
+```json
+{"type": "ON_STREET"}
+```
+```json
+{"type": "CAR_PARK"}
+```
+```json
+{"type": null}
+```
+---
