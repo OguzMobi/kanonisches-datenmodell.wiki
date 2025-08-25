@@ -74,7 +74,7 @@ Es dient als **eindeutiger Schlüssel** für den Datensatz und ermöglicht die *
 {"externalId": "parkplaetze-krefeld-13"}
 ```
 ```json
-{"externalId": taxistand-nrw-03}
+{"externalId": "taxistand-nrw-03"}
 ```
 ```json
 {"externalId": null}
