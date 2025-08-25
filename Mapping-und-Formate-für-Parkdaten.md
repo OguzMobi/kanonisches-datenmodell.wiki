@@ -165,3 +165,19 @@ Dieses Feld beschreibt die Öffnungszeiten der Parkfläche in freier, natürlich
 {"openingTimesDescription": "null"}
 ```
 ---
+### 🔹isOpenNow
+
+_TEXTEXT_
+
+**Typ:** `Boolean`
+
+```json
+{"": }
+```
+```json
+{"": }
+```
+```json
+{"": }
+```
+---
