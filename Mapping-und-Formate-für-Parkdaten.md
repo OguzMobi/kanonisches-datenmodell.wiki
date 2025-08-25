@@ -131,3 +131,31 @@ Dieses Feld beschreibt die Ausstattung und Services, die an der Parkfläche verf
 ```json
 {"equipmentAndServices": null}
 ```
+---
+### 🔹security
+
+Dieses Feld beschreibt die **Sicherheitsaspekte**, die an der Parkfläche vorhanden sind, in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Informationen bereitstellt; ansonsten bleibt der Wert `null`. Der Text sollte **klar und präzise** angeben, welche Sicherheitsvorkehrungen vorhanden sind (z. B. Videoüberwachung, Schranken, Wachpersonal) und keine codierten Werte oder Enums enthalten.
+
+**Typ:** `String`
+
+**Beispiele:**  
+```json
+{"security": "Videoüberwachung und Schranken vorhanden"}
+```
+```json
+{"security": "Wachpersonal rund um die Uhr, beleuchtetes Gelände"}
+```
+```json
+{"security": null}
+```
+---
+### 🔹openingTimesDescription
+
+Dieses Feld beschreibt die Öffnungszeiten der Parkfläche in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Informationen bereitstellt; ansonsten bleibt der Wert null. Der Text sollte klar und präzise angeben, wann die Parkfläche geöffnet ist (z. B. „Mo-Fr 08:00–17:00“, „24/7“, „nur nach Vereinbarung“) und keine codierten Werte oder Enums enthalten.
+
+**Typ:** `String`
+
+```json
+```
+```
+```
