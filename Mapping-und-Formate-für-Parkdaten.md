@@ -100,9 +100,9 @@ Es dient zur **Versionierung des externen Datensatzes** (z. B. wenn ein Importer
 ---
 ### 🔹type  
 
-**Typ:** `Enum`  
+Dieses Feld beschreibt die **Art der Parkfläche** und dient zur Klassifikation. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt, ansonsten bleibt es `null`. Die möglichen Werte sind standardisiert und stammen aus einem festgelegten Enum (z. B. `"ON_STREET"`, `"CAR_PARK"`, `"OFF_STREET_PARKING_GROUND"`). Der Wert muss **eindeutig zur Parkplatzart passen** und darf nicht frei erfunden werden. Für genauere Kategorisierung siehe Kapitel "Kategorisierung der Parkplatz- Arten" 
 
-Dieses Feld beschreibt die **Art der Parkfläche** und dient zur Klassifikation. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt, ansonsten bleibt es `null`. Die möglichen Werte sind standardisiert und stammen aus einem festgelegten Enum (z. B. `"ON_STREET"`, `"CAR_PARK"`, `"OFF_STREET_PARKING_GROUND"`). Der Wert muss **eindeutig zur Parkplatzart passen** und darf nicht frei erfunden werden. Für genauere Kategorisierung siehe Kapitel "Kategorisierung der Parkplatz- Arten"  
+**Typ:** `Enum`  
 
 **Beispiele:**  
 ```json
@@ -115,3 +115,19 @@ Dieses Feld beschreibt die **Art der Parkfläche** und dient zur Klassifikation.
 {"type": null}
 ```
 ---
+### 🔹equipmentAndServices
+
+Dieses Feld beschreibt die Ausstattung und Services, die an der Parkfläche verfügbar sind, in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Informationen bereitstellt; ansonsten bleibt der Wert null. Der Text sollte klar und präzise angeben, welche Einrichtungen oder Dienstleistungen vorhanden sind (z. B. Ladestationen, WC, Fahrradständer, überdachte Parkplätze) und keine codierten Werte oder Enums enthalten.
+
+**Typ:** `String` 
+
+**Beispiele:**  
+```json
+{"equipmentAndServices": "Ladestation für Elektroautos, Fahrradständer, überdachte Parkplätze"}
+```
+```json
+{"equipmentAndServices": "Toiletten und Getränkeautomat vorhanden"}
+```
+```json
+{"equipmentAndServices": null}
+```
