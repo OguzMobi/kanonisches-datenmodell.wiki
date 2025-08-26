@@ -217,6 +217,7 @@ Dieses Feld enthält **Informationen über den Betreiber** der Parkfläche in fr
 ```json
 {"operatorInformation": null}
 ```
+---
 ### 🔹tariffDescription
 
 Dieses Feld beschreibt die **Parkgebühren** der Parkfläche in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Informationen bereitstellt; ansonsten bleibt der Wert `null`. Der Text sollte **klar und präzise** angeben, welche Tarife gelten (z. B. „2 € pro Stunde“, „kostenlos am Wochenende“). 
@@ -233,3 +234,21 @@ Dieses Feld beschreibt die **Parkgebühren** der Parkfläche in freier, natürli
 ```json
 {"tariffDescription": null}
 ```
+---
+### 🔹freeParking
+
+Dieses Feld gibt an, ob die **Parkfläche kostenfrei** ist. Der Wert ist `true`, wenn das Parken an diesem Standort kostenlos ist, und `false`, wenn Gebühren erhoben werden. Wenn keine Information vorliegt, bleibt der Wert `null`. 
+
+**Typ:** `Boolean`  
+
+**Beispiele:**  
+```json
+{"freeParking": true}
+```
+```json
+{"freeParking": false}
+```
+```json
+{"freeParking": null}
+```
+---
