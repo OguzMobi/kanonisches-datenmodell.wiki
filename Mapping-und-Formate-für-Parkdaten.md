@@ -201,3 +201,19 @@ Dieses Feld gibt an, ob die **Parkfläche vorübergehend geschlossen** ist – u
 {"temporaryClosed": null}
 ```
 ---
+### 🔹operatorInformation
+
+Dieses Feld enthält **Informationen über den Betreiber** der Parkfläche in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Informationen bereitstellt; ansonsten bleibt der Wert `null`. 
+
+**Typ:** `String`  
+
+**Beispiele:**  
+```json
+{"operatorInformation": "Stadtwerke München"}
+```
+```json
+{"operatorInformation": "Niederlassung Ost","+49 345 940 997 00","https://www.autobahn.de/ost"}
+```
+```json
+{"operatorInformation": null}
+```
