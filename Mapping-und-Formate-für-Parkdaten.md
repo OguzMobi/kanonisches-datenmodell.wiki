@@ -167,17 +167,20 @@ Dieses Feld beschreibt die Öffnungszeiten der Parkfläche in freier, natürlich
 ---
 ### 🔹isOpenNow
 
-_TEXTEXT_
+Dieses Feld gibt an, ob die **Parkfläche aktuell geöffnet** ist. Der Wert ist `true`, wenn die Parkfläche zum Zeitpunkt der Abfrage geöffnet ist, und `false`, wenn sie geschlossen ist. Wenn keine Information vorliegt, bleibt der Wert `null`.  
+
 
 **Typ:** `Boolean`
 
+**Beispiele:**  
+
 ```json
-{"": }
+{"isOpenNow": true}
 ```
 ```json
-{"": }
+{"isOpenNow": false}
 ```
 ```json
-{"": }
+{"isOpenNow": null }
 ```
 ---
