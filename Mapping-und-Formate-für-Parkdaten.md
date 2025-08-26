@@ -184,3 +184,20 @@ Dieses Feld gibt an, ob die **Parkfläche aktuell geöffnet** ist. Der Wert ist 
 {"isOpenNow": null }
 ```
 ---
+### 🔹temporaryClosed
+
+Dieses Feld gibt an, ob die **Parkfläche vorübergehend geschlossen** ist – unabhängig von den regulären Öffnungszeiten. Der Wert ist `true`, wenn die Parkfläche beispielsweise wegen Wartung oder Bauarbeiten geschlossen ist, und `false`, wenn sie normal verfügbar ist.
+
+**Typ:** `Boolean`  
+
+**Beispiele:**  
+```json
+{"temporaryClosed": true}
+```
+```json
+{"temporaryClosed": false}
+```
+```json
+{"temporaryClosed": null}
+```
+---
