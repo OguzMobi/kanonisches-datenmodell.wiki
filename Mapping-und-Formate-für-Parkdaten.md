@@ -252,3 +252,10 @@ Dieses Feld gibt an, ob die **Parkfläche kostenfrei** ist. Der Wert ist `true`,
 {"freeParking": null}
 ```
 ---
+### 🔹zoneDescription
+
+textext
+
+**Typ:** `String`
+
+**Beispiele:**
