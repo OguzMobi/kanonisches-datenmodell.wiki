@@ -259,7 +259,7 @@ Dieses Feld gibt an, ob die **Parkfläche kostenfrei** ist. Der Wert ist `true`,
 ---
 ### 🔹zoneDescription
 
-Dieses Feld beschreibt eine **spezifische Zone**, zu der die Parkfläche gehört, in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt die Liste leer `[]`. Typische Beispiele sind Tarifzonen, Bewirtschaftungszonen oder städtische Parkzonen. 
+Dieses Feld beschreibt eine **spezifische Zone**, zu der die Parkfläche gehört, in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt die Liste leer `[]`. Typische Beispiele sind Tarifzonen, Bewirtschaftungszonen oder städtische Parkzonen. Sie kann ebenfalls wie in Beispiel 2 formatiert dargestellt werden.
 
 **Typ:** `String`
 
@@ -268,7 +268,7 @@ Dieses Feld beschreibt eine **spezifische Zone**, zu der die Parkfläche gehört
 {"zoneDescription": ["Innenstadt Tarifzone A"]}
 ```
 ```json
-{"zoneDescription": ["Bewohnerparkzone West"]}
+{"zoneDescription": [de:05124:11313, "Wuppertal Sonnborn Bf", "Wuppertal"]}
 ```
 ```json
 {"zoneDescription": []}
