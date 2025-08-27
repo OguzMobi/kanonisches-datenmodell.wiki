@@ -408,3 +408,30 @@ Die möglichen Werte stammen aus dem **Enum `AssignmentTypeEnum`**:
 ```json
 {"typeOfAssignment": []}
 ```
+Zugehörige Enums
+
+- `UserTypeEnum` – beschreibt die Benutzertypen, z. B. „DISABLED“, „WOMEN“, „EMPLOYEES“.
+- `VehicleTypeEnum` – beschreibt die Fahrzeugtypen, z. B. „CAR“, „VAN“, „BUS“.
+- `FuelTypeEnum` – beschreibt den Treibstofftyp, z. B. „ALL“, „PETROL“, „BATTERY“.
+
+
+- `additionalAssignment` - Dieses Feld beschreibt eine **zusätzliche Zuweisung** der Parkfläche in freier, natürlicher Sprache. Hier können zusätzliche Hinweise oder Einschränkungen angegeben werden, die nicht durch `assignedFor` und `typeOfAssignment` abgedeckt sind. Zum Beispiel: „Reserviert für Veranstaltungen am Wochenende“ oder „Zusätzliche Plätze für Elektrofahrzeuge während der Messe“.  
+- `availableSpaces` - Dieses Feld gibt die **aktuell freien Stellplätze** innerhalb des Parkplatzes für die angegebene Zuweisung an (z. B. für LKWs). Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt der Wert `null`.  
+⚠️ Hinweis: Dieses Feld **soll nur in Verbindung mit `typeOfAssignment` = `OPTIMISED_FOR` oder `ALLOWED_FOR`** verwendet werden und **nicht für einzelne Stellplätze**. 
+
+**Zusammenfassendes Beispiel:*
+
+```json
+{"assignedFor": [
+        {
+            "typeOfAssignment": "ONLY_FOR",
+            "vehicleType": null,
+            "fuelType": null,
+            "user": "DISABLED",
+            "additionalAssignment": null,
+            "availableSpaces": 1
+        }
+  ]
+}
+```
+---
