@@ -268,7 +268,7 @@ Dieses Feld beschreibt eine **spezifische Zone**, zu der die Parkfläche gehört
 {"zoneDescription": ["Innenstadt Tarifzone A"]}
 ```
 ```json
-{"zoneDescription": [de:05124:11313, "Wuppertal Sonnborn Bf", "Wuppertal"]}
+{"zoneDescription": ["de:05124:11313", "Wuppertal Sonnborn Bf", "Wuppertal"]}
 ```
 ```json
 {"zoneDescription": []}
