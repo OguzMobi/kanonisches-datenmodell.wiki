@@ -117,52 +117,52 @@ Dieses Feld beschreibt die **Art der Parkfläche** und dient zur Klassifikation.
 ---
 ### 🔹equipmentAndServices
 
-Dieses Feld beschreibt die Ausstattung und Services, die an der Parkfläche verfügbar sind, in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Informationen bereitstellt; ansonsten bleibt der Wert null. Der Text sollte klar und präzise angeben, welche Einrichtungen oder Dienstleistungen vorhanden sind (z. B. Ladestationen, WC, Fahrradständer, überdachte Parkplätze) und keine codierten Werte oder Enums enthalten.
+Dieses Feld beschreibt die Ausstattung und Services, die an der Parkfläche verfügbar sind, in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Informationen bereitstellt; ansonsten bleibt die Liste leer `[]`. Der Text sollte klar und präzise angeben, welche Einrichtungen oder Dienstleistungen vorhanden sind (z. B. Ladestationen, WC, Fahrradständer, überdachte Parkplätze) und keine codierten Werte oder Enums enthalten.
 
 **Typ:** `String` 
 
 **Beispiele:**  
 ```json
-{"equipmentAndServices": "Ladestation für Elektroautos, Fahrradständer, überdachte Parkplätze"}
+{"equipmentAndServices": ["Ladestation für Elektroautos, Fahrradständer, überdachte Parkplätze"]}
 ```
 ```json
-{"equipmentAndServices": "Toiletten und Getränkeautomat vorhanden"}
+{"equipmentAndServices": ["Toiletten und Getränkeautomat vorhanden"]}
 ```
 ```json
-{"equipmentAndServices": null}
+{"equipmentAndServices": []}
 ```
 ---
 ### 🔹security
 
-Dieses Feld beschreibt die **Sicherheitsaspekte**, die an der Parkfläche vorhanden sind, in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Informationen bereitstellt; ansonsten bleibt der Wert `null`. Der Text sollte **klar und präzise** angeben, welche Sicherheitsvorkehrungen vorhanden sind (z. B. Videoüberwachung, Schranken, Wachpersonal) und keine codierten Werte oder Enums enthalten.
+Dieses Feld beschreibt die **Sicherheitsaspekte**, die an der Parkfläche vorhanden sind, in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Informationen bereitstellt; ansonsten bleibt die Liste leer `[]`. Der Text sollte **klar und präzise** angeben, welche Sicherheitsvorkehrungen vorhanden sind (z. B. Videoüberwachung, Schranken, Wachpersonal) und keine codierten Werte oder Enums enthalten.
 
 **Typ:** `String`
 
 **Beispiele:**  
 ```json
-{"security": "Videoüberwachung und Schranken vorhanden"}
+{"security": ["Videoüberwachung und Schranken vorhanden"]}
 ```
 ```json
-{"security": "Wachpersonal rund um die Uhr, beleuchtetes Gelände"}
+{"security": ["Wachpersonal rund um die Uhr, beleuchtetes Gelände"]}
 ```
 ```json
-{"security": null}
+{"security": []}
 ```
 ---
 ### 🔹openingTimesDescription
 
-Dieses Feld beschreibt die Öffnungszeiten der Parkfläche in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Informationen bereitstellt; ansonsten bleibt der Wert null. Der Text sollte klar und präzise angeben, wann die Parkfläche geöffnet ist (z. B. „Mo-Fr 08:00–17:00“, „24/7“, „nur nach Vereinbarung“) und keine codierten Werte oder Enums enthalten. Bitte an die Vorgaben von OSM halten https://wiki.openstreetmap.org/wiki/Key:opening_hours 
+Dieses Feld beschreibt die Öffnungszeiten der Parkfläche in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Informationen bereitstellt; ansonsten bleibt die Liste leer `[]`. Der Text sollte klar und präzise angeben, wann die Parkfläche geöffnet ist (z. B. „Mo-Fr 08:00–17:00“, „24/7“, „nur nach Vereinbarung“) und keine codierten Werte oder Enums enthalten. Bitte an die Vorgaben von OSM halten https://wiki.openstreetmap.org/wiki/Key:opening_hours 
 
 **Typ:** `String`
 
 ```json
-{"openingTimesDescription": "Mo-Fr 08:00–17:00"}
+{"openingTimesDescription": ["Mo-Fr 08:00–17:00"]}
 ```
 ```json
-{"openingTimesDescription": "Mo-Fr 08:00-12:00,13:00-17:30"}
+{"openingTimesDescription": ["Mo-Fr 08:00-12:00,13:00-17:30"]}
 ```
 ```json
-{"openingTimesDescription": "null"}
+{"openingTimesDescription": []}
 ```
 ---
 ### 🔹isOpenNow
@@ -203,36 +203,36 @@ Dieses Feld gibt an, ob die **Parkfläche vorübergehend geschlossen** ist – u
 ---
 ### 🔹operatorInformation
 
-Dieses Feld enthält **Informationen über den Betreiber** der Parkfläche in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Informationen bereitstellt; ansonsten bleibt der Wert `null`. 
+Dieses Feld enthält **Informationen über den Betreiber** der Parkfläche in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Informationen bereitstellt; ansonsten bleibt die Liste leer `[]`. 
 
 **Typ:** `String`  
 
 **Beispiele:**  
 ```json
-{"operatorInformation": "Stadtwerke München"}
+{"operatorInformation": ["Stadtwerke München"]}
 ```
 ```json
-{"operatorInformation": "Niederlassung Ost","+49 345 940 997 00","https://www.autobahn.de/ost"}
+{"operatorInformation": ["Niederlassung Ost","+49 345 940 997 00","https://www.autobahn.de/ost"]}
 ```
 ```json
-{"operatorInformation": null}
+{"operatorInformation": []}
 ```
 ---
 ### 🔹tariffDescription
 
-Dieses Feld beschreibt die **Parkgebühren** der Parkfläche in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Informationen bereitstellt; ansonsten bleibt der Wert `null`. Der Text sollte **klar und präzise** angeben, welche Tarife gelten (z. B. „2 € pro Stunde“, „kostenlos am Wochenende“). 
+Dieses Feld beschreibt die **Parkgebühren** der Parkfläche in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Informationen bereitstellt; ansonsten bleibt die Liste leer `[]`. Der Text sollte **klar und präzise** angeben, welche Tarife gelten (z. B. „2 € pro Stunde“, „kostenlos am Wochenende“). 
 
 **Typ:** `String`  
 
 **Beispiele:**  
 ```json
-{"tariffDescription": "2 € pro Stunde, max. 10 € pro Tag"}
+{"tariffDescription": ["2 € pro Stunde, max. 10 € pro Tag"]}
 ```
 ```json
-{"tariffDescription": "Kostenlos am Wochenende"}
+{"tariffDescription": ["Kostenlos am Wochenende"]}
 ```
 ```json
-{"tariffDescription": null}
+{"tariffDescription": []}
 ```
 ---
 ### 🔹freeParking
@@ -254,8 +254,18 @@ Dieses Feld gibt an, ob die **Parkfläche kostenfrei** ist. Der Wert ist `true`,
 ---
 ### 🔹zoneDescription
 
-textext
+Dieses Feld beschreibt eine **spezifische Zone**, zu der die Parkfläche gehört, in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt die Liste leer `[]`. Typische Beispiele sind Tarifzonen, Bewirtschaftungszonen oder städtische Parkzonen. 
 
 **Typ:** `String`
 
 **Beispiele:**
+```json
+{"zoneDescription": ["Innenstadt Tarifzone A"]}
+```
+```json
+{"zoneDescription": ["Bewohnerparkzone West"]}
+```
+```json
+{"zoneDescription": []}
+```
+---
