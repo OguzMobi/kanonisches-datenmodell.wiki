@@ -153,6 +153,11 @@ Dieses Feld beschreibt die **Sicherheitsaspekte**, die an der Parkfläche vorhan
 
 Dieses Feld beschreibt die Öffnungszeiten der Parkfläche in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Informationen bereitstellt; ansonsten bleibt die Liste leer `[]`. Der Text sollte klar und präzise angeben, wann die Parkfläche geöffnet ist (z. B. „Mo-Fr 08:00–17:00“, „24/7“, „nur nach Vereinbarung“) und keine codierten Werte oder Enums enthalten. Bitte an die Vorgaben von OSM halten https://wiki.openstreetmap.org/wiki/Key:opening_hours 
 
+Für strukturierte Angaben können die **OpenStreetMap-Notation für Öffnungszeiten** und **ISO-8601-Zeitangaben** herangezogen werden, zum Beispiel:  
+- `Mo-Fr 08:00-17:00` = Montag bis Freitag von 08:00 bis 17:00 Uhr  
+- `24/7` = durchgehend geöffnet  
+- `Sa-Su 10:00-20:00` = Samstag und Sonntag von 10:00 bis 20:00 Uhr  
+
 **Typ:** `String`
 
 ```json
@@ -284,5 +289,27 @@ Dieses Feld enthält eine **URL-Adresse**, die auf eine Internetressource verwei
 ```
 ```json
 {"urlLinkAddress": null}
+```
+---
+### 🔹maximumParkingDuration
+
+Dieses Feld gibt die **maximale Parkdauer** an, die an der Parkfläche erlaubt ist. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt der Wert `null`. 
+
+Die Dauer wird im **ISO-8601-Format** angegeben, zum Beispiel:  
+- `PT2H` = 2 Stunden  
+- `P1D` = 1 Tag  
+- `PT30M` = 30 Minuten  
+
+**Typ:** `Duration`  
+
+**Beispiele:**  
+```json
+{"maximumParkingDuration": "PT2H"} 
+```
+```json
+{"maximumParkingDuration": "P1D"} 
+```
+```json
+{"maximumParkingDuration": null} 
 ```
 ---
