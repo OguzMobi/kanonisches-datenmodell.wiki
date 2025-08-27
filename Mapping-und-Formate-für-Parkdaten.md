@@ -313,3 +313,52 @@ Die Dauer wird im **ISO-8601-Format** angegeben, zum Beispiel:
 {"maximumParkingDuration": null} 
 ```
 ---
+### 🔹numberOfSpaces
+
+Dieses Feld gibt die **Gesamtanzahl der Parkplätze** an, die an der Parkfläche verfügbar sind. Geschlossene Stellplätze (z. B. wegen Wartung oder Bauarbeiten) sind dabei **nicht enthalten**. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt der Wert `null`.
+
+**Typ:** `Integer`  
+
+**Beispiele:**  
+```json
+{"numberOfSpaces": 120}
+```
+```json
+{"numberOfSpaces": null}
+```
+---
+### 🔹availableSpaces
+
+Dieses Feld gibt die **aktuell freien Stellplätze** an, die an der Parkfläche verfügbar sind. Es beschreibt also die Anzahl der **momentan unbesetzten Parkplätze**. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt der Wert `null`. Der Wert ist **dynamisch** und kann sich in **Echtzeit** ändern.
+
+**Typ:** `Integer`  
+
+**Beispiele:**  
+```json
+{"availableSpaces": 37}
+```
+```json
+{"availableSpaces": 0}
+```
+```json
+{"availableSpaces": null}
+```
+---
+### 🔹id
+
+Dieses Feld enthält den **eindeutigen Identifikator** der Parkfläche (Rohdatei). Es wird automatisch vergeben und dient dazu, die Parkfläche in Datensätzen eindeutig zu referenzieren. Der Wert darf **nicht null** sein und sollte für jede Parkfläche einzigartig sein.  
+
+**Typ:** `String`  
+
+**Beispiele:**  
+```json
+{"id": "parking_12345"}
+```
+```json
+{"id": "DE-TH-073021"}
+```
+---
+
+
+
+
