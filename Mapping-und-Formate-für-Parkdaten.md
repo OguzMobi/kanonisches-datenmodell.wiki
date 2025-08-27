@@ -358,7 +358,31 @@ Dieses Feld enthält den **eindeutigen Identifikator** der Parkfläche (Rohdatei
 {"id": "DE-TH-073021"}
 ```
 ---
+### 🔹occupancyTrend
 
+Dieses Feld beschreibt den **Trend der Belegung** der Parkplätze an der Parkfläche. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt der Wert `null`. 
 
+Die möglichen Werte stammen aus einem **Enum `ParkingOccupancyTrendEnum`**, zum Beispiel:  
+- `INCREASING` = Die Belegung steigt.  
+- `DECREASING` = Die Belegung sinkt.  
+- `STABLE` = Die Belegung bleibt ungefähr gleich.  
+- `UNKNOWN` = Kein Trend verfügbar.  
+
+**Typ:** `ParkingOccupancyTrendEnum`  
+
+**Beispiele:**  
+```json
+{"occupancyTrend": "INCREASING"}
+```
+```json
+{"occupancyTrend": "STABLE"}
+```
+```json
+{"occupancyTrend": "UNKNOWN"}
+```
+```json
+{"occupancyTrend": null}
+```
+---
 
 
