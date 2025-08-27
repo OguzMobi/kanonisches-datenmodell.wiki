@@ -384,5 +384,27 @@ Die möglichen Werte stammen aus einem **Enum `ParkingOccupancyTrendEnum`**, zum
 {"occupancyTrend": null}
 ```
 ---
+### 🔹assignedFor
+
+Dieses Feld gibt an, ob die Zuweisung der Parkfläche **einschließend, ausschließlich, optimiert oder verboten** ist. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt die Liste leer `[]`.  
+
+Die möglichen Werte stammen aus dem **Enum `AssignmentTypeEnum`**:
 
 
+- `ALLOWED_FOR` = Die angegebenen Benutzer- oder Fahrzeugtypen sind **erlaubt**. 
+- `ONLY_FOR` = **Nur** die angegebenen Zuweisungen sind erlaubt; alle anderen nicht. Dies ist **gruppen-spezifisch**, d. h. die Angabe von Nutzern schränkt nicht Fahrzeuge ein und umgekehrt. 
+- `OPTIMISED_FOR` = Die Parkfläche oder der Stellplatz ist **für diese Zuweisung optimiert**, andere Zuweisungen sind nicht automatisch verboten. 
+- `PROHIBITED_FOR` = Diese Zuweisung ist **auf der Fläche oder am Stellplatz verboten**. 
+
+**Typ:** `AssignmentTypeEnum`  
+
+**Beispiele:**  
+```json
+{"typeOfAssignment": "ALLOWED_FOR"}
+```
+```json
+{"typeOfAssignment": "ONLY_FOR"}
+```
+```json
+{"typeOfAssignment": []}
+```
