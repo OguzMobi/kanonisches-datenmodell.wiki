@@ -269,3 +269,20 @@ Dieses Feld beschreibt eine **spezifische Zone**, zu der die Parkfläche gehört
 {"zoneDescription": []}
 ```
 ---
+### 🔹urlLinkAddress
+
+Dieses Feld enthält eine **URL-Adresse**, die auf eine Internetressource verweist, von der weitere relevante Informationen zur Parkfläche abgerufen werden können. Es wird nur gesetzt, wenn die Quelle eine gültige URL bereitstellt; ansonsten bleibt der Wert `null`. 
+
+**Typ:** `String`  
+
+**Beispiele:**  
+```json
+{"urlLinkAddress": "https://www.stadtwerke-muenchen.de/parkhaus/zentral"}
+```
+```json
+{"urlLinkAddress": "https://www.autobahn.de/ost"}
+```
+```json
+{"urlLinkAddress": null}
+```
+---
