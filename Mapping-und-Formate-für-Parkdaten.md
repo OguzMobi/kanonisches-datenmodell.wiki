@@ -114,6 +114,41 @@ Dieses Feld beschreibt die **Art der Parkfläche** und dient zur Klassifikation.
 {"type": null}
 ```
 ---
+#### 🔹 ParkingSiteTypeEnum
+
+Enumeration zur Beschreibung der **Art einer Parkfläche**. Sie dient der Klassifikation, z. B. für die Zuordnung von Services, Optimierungen oder Einschränkungen.  
+
+🔸 Mögliche Werte
+
+- **CAR_PARK**  
+  Ein Parkhaus oder Parkplatz in Form eines Gebäudes.
+
+- **ON_STREET**  
+  Parken entlang der Straße.
+
+- **OFF_STREET_PARKING_GROUND**  
+  Parkplatz auf freiem Gelände, meist nur eine Ebene.
+
+- **MOTORWAY_PARKING**  
+  Autobahnparkplatz, meist inklusive Lkw-Parkmöglichkeiten und Serviceeinrichtungen für Fahrer.
+
+- **RESTAREA**  
+  Rastplatz. Lkw-Parkmöglichkeiten möglich, Fokus liegt auf Pkw.
+
+- **TEMPORARY_PARKING**  
+  Temporäre Parkfläche, z. B. für Bauarbeiten vorgesehen. Qualität und Ausstattung können provisorisch sein.
+
+- **SPECIAL_LOCATION_PARKING**  
+  Parkplatz zu einer spezifischen Einrichtung gehörend, z. B. Bahnhof, Flughafen, Einkaufszentrum.
+
+- **OTHER**  
+  Sonstige Parkflächen, die nicht in die oben genannten Kategorien passen.
+
+✅ Hinweise
+- Die Klassifikation hilft, **Services, Regeln und Optimierungen** je nach Parkflächentyp zu differenzieren.  
+- Wird häufig zusammen mit `equipmentAndServices`, `security` oder `tariffDescription` genutzt, um **kontextbezogene Informationen** bereitzustellen.
+
+---
 ### 🔹equipmentAndServices
 
 Dieses Feld beschreibt die Ausstattung und Services, die an der Parkfläche verfügbar sind, in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Informationen bereitstellt; ansonsten bleibt die Liste leer `[]`. Der Text sollte klar und präzise angeben, welche Einrichtungen oder Dienstleistungen vorhanden sind (z. B. Ladestationen, WC, Fahrradständer, überdachte Parkplätze) und keine codierten Werte oder Enums enthalten.
