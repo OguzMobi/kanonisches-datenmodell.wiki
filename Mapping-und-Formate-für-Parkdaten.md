@@ -603,7 +603,7 @@ Optional können folgende Felder verwendet werden, um die Gültigkeit weiter zu 
 Zusätzliche Zeitpunkte:  
 - **systemTime**: Erstellungszeitpunkt des Datensatzes.  
 - **expiryTime**: Verfallszeitpunkt. Muss ≥ `endTime` sein, falls ein `endTime` vorhanden ist, oder > `startTime`, falls kein `endTime` gesetzt ist. Der Verfallszeitpunkt gibt an, **wie lange ein Datensatz maximal gültig ist**; danach gilt er auf jeden Fall als ungültig.  
-
+- **deletionTime**: Löschzeitpunkt des zugeordneten Datensatzes. Falls dieses Feld gesetzt ist, wird der zugeordnete Datensatz als Löschmarkierung für das Objekt interpretiert.
 **Typ:** `Object` (mit `startTime`, `endTime`, `validPeriods`, `exceptionPeriods`, `systemTime`, `expiryTime`) `Date Time`  
 
 **Beispiele:**  
@@ -611,7 +611,12 @@ Zusätzliche Zeitpunkte:
 {
   "time": {
     "startTime": "2025-09-30T08:00:00Z",
-    "endTime": "2025-10-01T08:00:00Z"
+    "endTime": "2025-10-01T08:00:00Z",
+    "validPeriods": [],
+    "exceptionPeriods": [],
+    "systemTime": null,
+    "expiryTime": null,
+    "deletionTime": null
   }
 }
 ```
@@ -623,7 +628,8 @@ Zusätzliche Zeitpunkte:
     "validPeriods": [{"start": "2025-09-30T09:00:00Z", "end": "2025-09-30T12:00:00Z"}],
     "exceptionPeriods": [{"start": "2025-09-30T10:00:00Z", "end": "2025-09-30T10:30:00Z"}],
     "systemTime": "2025-09-29T12:00:00Z",
-    "expiryTime": "2025-10-02T08:00:00Z"
+    "expiryTime": "2025-10-02T08:00:00Z",
+    "deletionTime" null
   }
 }
 ```
