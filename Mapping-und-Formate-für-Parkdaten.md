@@ -406,7 +406,7 @@ Die möglichen Werte stammen aus dem **Enum `AssignmentTypeEnum`**:
 {"typeOfAssignment": "ONLY_FOR"}
 ```
 ```json
-{"typeOfAssignment": []}
+{"typeOfAssignment": null}
 ```
 Zugehörige Enums
 
