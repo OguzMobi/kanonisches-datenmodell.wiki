@@ -470,5 +470,28 @@ Dieses Feld enthält **Informationen zu einem spezifischen Zugangspunkt** (Einfa
 {"specificAccessInformation": []}
 ```
 ---
+### 🔹level
+
+Dieses Feld gibt das **Stockwerk** oder die **Ebene** der Parkfläche an.  
+- `0` = Erdgeschoss  
+- `1` = erste Ebene  
+- usw.  
+
+Alternativ kann es auch die erste Ebene eines gesamten Parkplatzes angeben, z. B. wenn sich die Parkfläche auf dem Dach eines Gebäudes befindet. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt der Wert `null`. Der Wertebereich entspricht **0 bis 1** (Integer).  
+
+**Typ:** `Integer`  
+
+**Beispiele:**  
+```json
+{"level": 0}
+```
+```json
+{"level": 1}
+```
+```json
+{"level": null}
+```
+
+
 
 
