@@ -776,8 +776,23 @@ Enumeration zur Beschreibung der **Nutzertypen**, für die eine Parkfläche, Aus
 ✅ Hinweise
 - Diese Enumeration erlaubt die **gezielte Einschränkung oder Freigabe von Parkflächen** für bestimmte Nutzergruppen.  
 - Sie wird häufig in Kombination mit `AssignmentTypeEnum`, `VehicleTypeEnum` und `FuelTypeEnum` verwendet, um **präzise Zugangsregeln** festzulegen.  
+---
+#### 🔹 availableSpaces
 
+Dieses Feld gibt die **Gesamtzahl der aktuell freien Stellplätze** innerhalb einer Parkfläche für eine bestimmte Zuweisung (Assignment) an, z. B. für LKW oder bestimmte Nutzergruppen.  
 
+Das Feld wird **nur in Verbindung mit `typeOfAssignment = "OPTIMISED_FOR"` oder `typeOfAssignment = "ALLOWED_FOR"`** verwendet.  
+Es darf **nicht** genutzt werden, wenn ein einzelner Stellplatz beschrieben wird.  
+
+**Typ:** `Integer`   
+
+**Beispiele:**  
+```json
+{"availableSpaces": 15}
+```
+```json
+{"availableSpaces": null}
+```
 ---
 ### 🔹locationDescriptor
 
