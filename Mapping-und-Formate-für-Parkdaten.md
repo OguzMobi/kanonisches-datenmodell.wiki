@@ -491,6 +491,25 @@ Alternativ kann es auch die erste Ebene eines gesamten Parkplatzes angeben, z.�
 ```json
 {"level": null}
 ```
+---
+### 🔹roadNumber
+
+Dieses Feld enthält die **Straßennummer**, wie sie von der Straßenbehörde vergeben wurde. Es dient der eindeutigen Identifikation der Straße, an der sich die Parkfläche befindet. Wenn keine Quelle diese Information bereitstellt, bleibt der Wert `null`.  
+
+**Typ:** `String`  
+
+**Beispiele:**  
+```json
+{"roadNumber": "B2"}
+```
+```json
+{"roadNumber": "A95"}
+```
+```json
+{"roadNumber": null}
+```
+
+
 
 
 
