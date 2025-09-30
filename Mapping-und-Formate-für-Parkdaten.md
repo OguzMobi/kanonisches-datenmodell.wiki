@@ -118,6 +118,8 @@ Dieses Feld beschreibt die **Art der Parkfläche** und dient zur Klassifikation.
 
 Enumeration zur Beschreibung der **Art einer Parkfläche**. Sie dient der Klassifikation, z. B. für die Zuordnung von Services, Optimierungen oder Einschränkungen.  
 
+**Typ:** `Enumeration`  
+
 🔸 Mögliche Werte
 
 - **CAR_PARK**  
