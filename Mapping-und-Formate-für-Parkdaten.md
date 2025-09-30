@@ -441,7 +441,7 @@ Enumeration zur Beschreibung der **Fahrzeugtypen**, für die ein Parkplatz, eine
 
 **Typ:** `Enumeration`  
 
-#### 🚗 Mögliche Werte
+🔸 Mögliche Werte
 
 - **AGRICULTURAL_VEHICLE**  
   Fahrzeug, das normalerweise für landwirtschaftliche Zwecke genutzt wird (z. B. Traktor, Mähdrescher).
@@ -587,9 +587,195 @@ Enumeration zur Beschreibung der **Fahrzeugtypen**, für die ein Parkplatz, eine
 - **OTHER**  
   Sonstige, nicht spezifizierte Fahrzeugtypen.
 
-#### ✅ Hinweise
+✅ Hinweise
 - Die Liste kombiniert **technische Fahrzeugkategorien** (z. B. M1, N1, N2, N3) mit **praktischen Anwendungsfällen** (Caravan, Trailer, Scooter).  
 - Sie kann für **Zugangsbeschränkungen, Optimierungen oder Verbote** in Kombination mit `AssignmentTypeEnum` verwendet werden.  
+---
+#### 🔹 FuelTypeEnum
+
+Enumeration zur Beschreibung der **Treibstoffarten**, die ein Fahrzeug nutzt bzw. die an einer Parkfläche oder Einrichtung (z. B. Tankstelle, Ladestation) berücksichtigt werden.  
+
+**Typ:** `Enumeration`  
+
+🔸 Mögliche Werte
+
+- **ALL**  
+  Alle Arten von Kraftstoff werden akzeptiert.
+
+- **BATTERY**  
+  Batterie (rein elektrischer Antrieb).
+
+- **BIODIESEL**  
+  Biodiesel.
+
+- **DIESEL**  
+  Kraftstoff für Selbstzündungsmotoren (CI = Compression Ignition).
+
+- **DIESEL_BATTERY_HYBRID**  
+  Hybridantrieb mit Diesel und Batterie.
+
+- **ETHANOL**  
+  Ethanol.
+
+- **HYDROGEN**  
+  Wasserstoff.
+
+- **LIQUID_GAS**  
+  Flüssiggas (inklusive LPG, generisch).
+
+- **LPG**  
+  Flüssiggas auf Erdölbasis (Liquefied Petroleum Gas).
+
+- **METHAN**  
+  Methangas (z. B. CNG).
+
+- **PETROL**  
+  Ottokraftstoff für Fremdzündungsmotoren (PI = Positive Ignition).
+
+- **PETROL_95_OCTANE**  
+  Benzin mit 95 Oktan.
+
+- **PETROL_98_OCTANE**  
+  Benzin mit 98 Oktan.
+
+- **PETROL_BATTERY_HYBRID**  
+  Hybridantrieb mit Benzin und Batterie.
+
+- **PETROL_LEADED**  
+  verbleites Benzin.
+
+- **PETROL_UNLEADED**  
+  unverbleites Benzin.
+
+- **UNKNOWN**  
+  Treibstoff unbekannt.
+
+- **OTHER**  
+  Sonstige, nicht spezifizierte Treibstoffarten.
+
+#### ✅ Hinweise
+- Diese Enumeration deckt **klassische Kraftstoffe** (Diesel, Benzin, LPG), **moderne Alternativen** (Biodiesel, Ethanol, Wasserstoff) sowie **Elektro/Hybrid-Antriebe** ab.  
+- Sie wird oft in Verbindung mit `AssignmentTypeEnum` und `VehicleTypeEnum` genutzt, um **Zugangsregeln oder Einschränkungen** für Parkflächen oder Umweltzonen zu beschreiben.  
+---
+#### 🔹 UserTypeEnum
+
+Enumeration zur Beschreibung der **Nutzertypen**, für die eine Parkfläche, Ausrüstung oder ein Service vorgesehen oder eingeschränkt ist.  
+
+**Typ:** `Enumeration`  
+
+🔸 Mögliche Werte
+
+- **ALL_USERS**  
+  Alle Nutzer.
+
+- **SHOPPERS**  
+  Einkäufer.
+
+- **HOTEL_GUESTS**  
+  Hotelgäste.
+
+- **SUBSCIBERS**  
+  Abonnenten.
+
+- **RESERVATION_HOLDERS**  
+  Nutzer mit einer gültigen Reservierung für den Parkzeitraum.
+
+- **SEASON_TICKETS_HOLDERS**  
+  Dauer- oder Saisonkarteninhaber.
+
+- **REGISTERED_DISABLED_USERS**  
+  Offiziell registrierte Menschen mit Behinderung.
+
+- **DISABLED**  
+  Menschen mit körperlicher Einschränkung.
+
+- **HANDICAPPED**  
+  Personen mit Beeinträchtigungen im Alltag.
+
+- **HEARING_IMPAIRED**  
+  Menschen mit Hörbeeinträchtigung.
+
+- **VISUAL_IMPAIRED**  
+  Menschen mit Sehbeeinträchtigung.
+
+- **WHEEL_CHAIR_USERS**  
+  Rollstuhlfahrer:innen.
+
+- **ELDERLY_USERS**  
+  Ältere Personen.
+
+- **FAMILYS**  
+  Familien.
+
+- **MEN**  
+  Männer.
+
+- **WOMEN**  
+  Frauen.
+
+- **PREGNANT_WOMEN**  
+  Schwangere Frauen.
+
+- **PENSIOERS**  
+  Rentner:innen.
+
+- **STUDENTS**  
+  Studierende.
+
+- **STAFF**  
+  Personal.
+
+- **EMPLOYEES**  
+  Angestellte.
+
+- **CUSTOMERS**  
+  Kund:innen.
+
+- **VISITORS**  
+  Besucher:innen.
+
+- **MEMBERS**  
+  Mitglieder.
+
+- **SHORT_TERM_PARKERS**  
+  Kurzzeitparkende.
+
+- **LONT_TERM_PARKER**  
+  Langzeitparkende.
+
+- **OBERNIGHT_PARKER**  
+  Übernachtende Parkende.
+
+- **SPORT_EVENT_AWAY_SUPPORTERS**  
+  Gästefans bei Sportveranstaltungen.
+
+- **SPORT_EVENT_HOME_SUPPORTERS**  
+  Heimfans bei Sportveranstaltungen.
+
+- **RESIDENTS**  
+  Anwohner:innen.
+
+- **COMMUTERS**  
+  Pendler:innen.
+
+- **PARK_AND_RIDE_USERS**  
+  Nutzer:innen, die vom Parkplatz auf den öffentlichen Verkehr umsteigen.
+
+- **PARK_AND_WALK_USERS**  
+  Nutzer:innen, die vom Parkplatz aus zu Fuß weitergehen.
+
+- **PARK_AND_CYCLE_USERS**  
+  Nutzer:innen, die vom Parkplatz auf das Fahrrad umsteigen.
+
+- **UNKNOWN**  
+  Nutzergruppe unbekannt.
+
+- **OTHER**  
+  Sonstige Nutzergruppen.
+
+✅ Hinweise
+- Diese Enumeration erlaubt die **gezielte Einschränkung oder Freigabe von Parkflächen** für bestimmte Nutzergruppen.  
+- Sie wird häufig in Kombination mit `AssignmentTypeEnum`, `VehicleTypeEnum` und `FuelTypeEnum` verwendet, um **präzise Zugangsregeln** festzulegen.  
 
 
 ---
