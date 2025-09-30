@@ -508,6 +508,85 @@ Dieses Feld enthält die **Straßennummer**, wie sie von der Straßenbehörde ve
 ```json
 {"roadNumber": null}
 ```
+---
+### 🔹roadName
+
+Dieses Feld enthält den **Namen der Straße**, an der sich die Parkfläche befindet. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt der Wert `null`.  
+
+**Typ:** `String`  
+
+**Beispiele:**  
+```json
+{"roadName": "Musterstraße"}
+```
+```json
+{"roadName": "Hauptstraße"}
+```
+```json
+{"roadName": null}
+```
+---
+### 🔹dimension
+
+Dieses Feld enthält **Maße der Parkfläche** in Form von Breite, Länge oder Höhe. Die Angaben dienen der **Abbildung der räumlichen Dimensionen** und müssen nicht unbedingt der tatsächlichen Quadratmeterzahl entsprechen, z. B. bei mehrstöckigen Gebäuden oder wenn bestimmte Zonen nicht zur Gesamtfläche zählen. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt der Wert `null`.  
+
+**Typ:** `Object` (z. B. mit `width`, `length`, `height`) `Meter`  
+
+**Beispiele:**  
+```json
+{"dimension": {"width": 2.5, "length": 5.0, "height": 2.0}}
+```
+```json
+{"dimension": {"width": 10.0, "length": 20.0}}
+```
+```json
+{"dimension": null}
+```
+---
+### 🔹coordinatesForDisplay
+
+Dieses Feld enthält die **Koordinaten**, die zur Darstellung der Parkfläche auf Karten oder in Benutzeroberflächen verwendet werden. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt der Wert `null`.  
+
+coordinatesForDisplay enthält `geometry`
+ 
+#### 🔹geometry
+
+Dieses Feld enthält die **geometrische Darstellung** der Parkfläche. Es kann verschiedene Geometrietypen abbilden, z. B. einen **Punkt**, ein **Polygon** oder eine **Fläche**. Die Geometrie wird verwendet, um die exakten räumlichen Grenzen der Parkfläche in Karten und GIS-Systemen darzustellen. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt der Wert `null`.  
+
+**Typ:** `Geometry`  
+
+**Beispiele:**  
+```json
+{"geometry": {"type": "Point", "coordinates": [11.5820, 48.1351]}}
+```
+```json
+{"geometry": {"type": "Polygon", "coordinates": [[[11.5820,48.1351],[11.5830,48.1351],[11.5830,48.1360],[11.5820,48.1360],[11.5820,48.1351]]]}}
+```
+```json
+{"geometry": null}
+```
+---
+#### 🔹srid
+
+Dieses Feld gibt das **Koordinatensystem** der Geometrie an. Es wird als **EPSG-Code** gespeichert und definiert, wie die Koordinaten interpretiert werden. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt der Wert `null`.  
+
+**Typ:** `Integer`  
+
+**Beispiele gängiger SRID-Werte:**  
+- `4326` = WGS 84 (geografische Koordinaten in Grad, üblich für GPS)  
+- `3857` = Spherical Mercator (projektiertes Koordinatensystem, oft für Webkarten)  
+Weitere Codes und Informationen: [https://epsg.io](https://epsg.io/?q=3857)  
+
+**Beispiele:**  
+```json
+{"srid": 4326}
+```
+```json
+{"srid": 3857}
+```
+```json
+{"srid": null}
+```
 
 
 
