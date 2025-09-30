@@ -452,3 +452,23 @@ Dieses Feld enthält eine **ergänzende, menschenlesbare Beschreibung des Stando
 ```json
 {"locationDescriptor": null}
 ```
+---
+### 🔹specificAccessInformation
+
+Dieses Feld enthält **Informationen zu einem spezifischen Zugangspunkt** (Einfahrt oder Ausfahrt) der Parkfläche in menschenlesbarer Form. Es wird verwendet, um z. B. die Straße oder den Bereich zu beschreiben, an dem sich der jeweilige Zugang befindet. Wenn keine Quelle diese Information bereitstellt, ansonsten bleibt die Liste leer `[]`.  
+
+**Typ:** `String`  
+
+**Beispiele:**  
+```json
+{"specificAccessInformation": "Einfahrt über Musterstraße 12"}
+```
+```json
+{"specificAccessInformation": "Ausfahrt Richtung Hauptstraße, neben der Tankstelle"}
+```
+```json
+{"specificAccessInformation": []}
+```
+---
+
+
