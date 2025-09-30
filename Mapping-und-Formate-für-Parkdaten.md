@@ -604,6 +604,7 @@ Zusätzliche Zeitpunkte:
 - **systemTime**: Erstellungszeitpunkt des Datensatzes.  
 - **expiryTime**: Verfallszeitpunkt. Muss ≥ `endTime` sein, falls ein `endTime` vorhanden ist, oder > `startTime`, falls kein `endTime` gesetzt ist. Der Verfallszeitpunkt gibt an, **wie lange ein Datensatz maximal gültig ist**; danach gilt er auf jeden Fall als ungültig.  
 - **deletionTime**: Löschzeitpunkt des zugeordneten Datensatzes. Falls dieses Feld gesetzt ist, wird der zugeordnete Datensatz als Löschmarkierung für das Objekt interpretiert.
+
 **Typ:** `Object` (mit `startTime`, `endTime`, `validPeriods`, `exceptionPeriods`, `systemTime`, `expiryTime`) `Date Time`  
 
 **Beispiele:**  
