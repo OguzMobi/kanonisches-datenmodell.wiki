@@ -60,7 +60,6 @@ Wenn keine Zeitzone explizit angegeben ist, wird **UTC** als Standard angenommen
 ```
 ---
 ### 🔹externalId  
-Dieses Feld ist **obligatorisch** [1..1].  
 Es dient als **eindeutiger Schlüssel** für den Datensatz und ermöglicht die **Identifikation** über verschiedene Systeme hinweg. Er sollte möglichst stabil bleiben (keine Änderungen bei trivialen Anpassungen). Hierbei sollte der Präfix immer der Name des mobidp-impoters sein, nach dem Stil: `"IMPORTER_NAME"- "Id_aus_der_Quelldatei"`  
 
 **Typ**  `String` 
