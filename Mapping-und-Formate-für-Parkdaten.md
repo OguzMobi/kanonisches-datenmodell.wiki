@@ -587,6 +587,49 @@ Weitere Codes und Informationen: [https://epsg.io](https://epsg.io/?q=3857)
 ```json
 {"srid": null}
 ```
+---
+### 🔹time
+
+Dieses Feld beschreibt den **zeitlichen Gültigkeitsbezug** eines Datensatzes und legt fest, **wann die Informationen gültig sind**.  
+
+- **startTime**: Beginn der Gültigkeit. Wenn nur `startTime` angegeben ist, gilt der Datensatz ab diesem Zeitpunkt.  
+- **endTime**: Ende der Gültigkeit. Wenn sowohl `startTime` als auch `endTime` angegeben sind, definiert dies einen **übergeordneten Gültigkeitszeitraum**. Alle Zeitpunkte ≥ `startTime` und < `endTime` liegen innerhalb dieses Bereichs. **endTime muss größer als startTime sein**.  
+
+Optional können folgende Felder verwendet werden, um die Gültigkeit weiter zu verfeinern:  
+- **validPeriods**: Legt Gültigkeitsperioden innerhalb des übergeordneten Zeitraums fest. Nur Zeitpunkte innerhalb dieser Perioden gelten als gültig.  
+- **exceptionPeriods**: Legt Nicht-Gültigkeitsperioden innerhalb des übergeordneten Zeitraums fest. Alle Zeitpunkte außerhalb dieser Perioden gelten als gültig.  
+- Wenn beide angegeben sind, werden zuerst die `validPeriods` ermittelt und anschließend die `exceptionPeriods` abgezogen.  
+
+Zusätzliche Zeitpunkte:  
+- **systemTime**: Erstellungszeitpunkt des Datensatzes.  
+- **expiryTime**: Verfallszeitpunkt. Muss ≥ `endTime` sein, falls ein `endTime` vorhanden ist, oder > `startTime`, falls kein `endTime` gesetzt ist. Der Verfallszeitpunkt gibt an, **wie lange ein Datensatz maximal gültig ist**; danach gilt er auf jeden Fall als ungültig.  
+
+**Typ:** `Object` (mit `startTime`, `endTime`, `validPeriods`, `exceptionPeriods`, `systemTime`, `expiryTime`) `Date Time`  
+
+**Beispiele:**  
+```json
+{
+  "time": {
+    "startTime": "2025-09-30T08:00:00Z",
+    "endTime": "2025-10-01T08:00:00Z"
+  }
+}
+```
+```json
+{
+  "time": {
+    "startTime": "2025-09-30T08:00:00Z",
+    "endTime": "2025-10-01T08:00:00Z",
+    "validPeriods": [{"start": "2025-09-30T09:00:00Z", "end": "2025-09-30T12:00:00Z"}],
+    "exceptionPeriods": [{"start": "2025-09-30T10:00:00Z", "end": "2025-09-30T10:30:00Z"}],
+    "systemTime": "2025-09-29T12:00:00Z",
+    "expiryTime": "2025-10-02T08:00:00Z"
+  }
+}
+```
+```json
+{"time": null}
+```
 
 
 
