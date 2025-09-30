@@ -418,7 +418,7 @@ Zugehörige Enums
 - `additionalAssignment` - Dieses Feld beschreibt eine **zusätzliche Zuweisung** der Parkfläche in freier, natürlicher Sprache. Hier können zusätzliche Hinweise oder Einschränkungen angegeben werden, die nicht durch `assignedFor` und `typeOfAssignment` abgedeckt sind. Zum Beispiel: „Reserviert für Veranstaltungen am Wochenende“ oder „Zusätzliche Plätze für Elektrofahrzeuge während der Messe“.  
 - `availableSpaces` - Dieses Feld gibt die **aktuell freien Stellplätze** innerhalb des Parkplatzes für die angegebene Zuweisung an (z. B. für LKWs). Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt der Wert `null`.  
 
-⚠️ Hinweis: Dieses Feld **soll nur in Verbindung mit `typeOfAssignment` = `OPTIMISED_FOR` oder `ALLOWED_FOR`** verwendet werden und **nicht für einzelne Stellplätze**. 
+⚠️ Hinweis: Dieses Feld **soll nur in Verbindung mit `typeOfAssignment` = `OPTIMISED_FOR`, `ONLY_FOR` oder `ALLOWED_FOR`** verwendet werden und **nicht für einzelne Stellplätze**. 
 
 **Zusammenfassendes Beispiel:*
 
@@ -435,6 +435,163 @@ Zugehörige Enums
   ]
 }
 ```
+#### 🔹 VehicleTypeEnum
+
+Enumeration zur Beschreibung der **Fahrzeugtypen**, für die ein Parkplatz, eine Regelung oder eine Einschränkung gilt.  
+
+**Typ:** `Enumeration`  
+
+#### 🚗 Mögliche Werte
+
+- **AGRICULTURAL_VEHICLE**  
+  Fahrzeug, das normalerweise für landwirtschaftliche Zwecke genutzt wird (z. B. Traktor, Mähdrescher).
+
+- **ANY_VEHICLE**  
+  Beliebiger Fahrzeugtyp.
+
+- **ARTICULATED_BUS**  
+  Gelenkbus.
+
+- **ARTICULATED_TROLLEY_BUS**  
+  Gelenk-Trolleybus.
+
+- **ARTICULATED_VEHICLE**  
+  Gelenkfahrzeug.
+
+- **BICYCLE**  
+  Fahrrad.
+
+- **BUS**  
+  Bus.
+
+- **CAR**  
+  Pkw (M1-Kategorie): max. 8 Sitzplätze zusätzlich zum Fahrersitz, max. 3,5 t.  
+
+- **CARAVAN**  
+  Wohnwagen.
+
+- **CAR_OR_LIGHT_VEHICLES**  
+  Pkw oder leichtes Fahrzeug.
+
+- **CAR_WITH_CARAVAN**  
+  Pkw mit angehängtem Wohnwagen.
+
+- **CAR_WITH_TRAILER**  
+  Pkw mit Anhänger.
+
+- **CONSTURCTION_OR_MAINTENANCE_VEHICLE**  
+  Bau- oder Wartungsfahrzeug (z. B. Bagger, Kran-Lkw).
+
+- **FOUR_WHEEL_DRIVE**  
+  Allradfahrzeug.
+
+- **HEAVY_GOODS_VEHICLE**  
+  Schwerlastfahrzeug über 3,5 t Gesamtgewicht.
+
+- **HEAVY_GOODS_VEHICLE_WITH_TRAILER**  
+  Schwerlastfahrzeug mit Anhänger.
+
+- **HEAVY_DUTY_TRANSPORTER**  
+  Schwertransporter (oft mit Übermaßen).
+
+- **HEAVY_VEHICLE**  
+  Schweres Fahrzeug (Gewichtsklasse).
+
+- **HIGHT_SIDE_VEHICLE**  
+  Hochbordiges Fahrzeug.
+
+- **LIGHT_COMMERCIAL_VEHICLE**  
+  Leichtes Nutzfahrzeug bis 3,5 t (N1).
+
+- **LARGE_CAR**  
+  Großwagen.
+
+- **LARGE_GOODS_VEHICLE**  
+  Großes Nutzfahrzeug über 3,5 t (N2 ≤ 12 t, sonst N3).
+
+- **LIGHT_COMMERCIAL_VEHICLE_WITH_TRAILER**  
+  Leichtes Nutzfahrzeug mit Anhänger.
+
+- **LORRY**  
+  Lkw (generisch).
+
+- **METRO**  
+  U-Bahn.
+
+- **MINIBUS**  
+  Kleinbus (M2): > 8 Sitzplätze, max. 5 t.
+
+- **MOPED**  
+  Moped (i. d. R. < 50cc, mit Pedalen).
+
+- **MOTORCYCLE**  
+  Motorrad.
+
+- **MOTORCYCLE_WITH_SIDE_CAR**  
+  Motorrad mit Beiwagen.
+
+- **MOTORHOME**  
+  Wohnmobil.
+
+- **MOTORSCOOTER**  
+  Motorroller (Durchstieg, kleine Räder).
+
+- **PASSENGER_CAR**  
+  Pkw (Personenbeförderung).
+
+- **SMALL_CAR**  
+  Kleinwagen.
+
+- **TANKER**  
+  Tankfahrzeug (für Flüssigfrachten).
+
+- **THREE_WHEELES_VEHICLE**  
+  Dreirädriges Fahrzeug (unspezifisch).
+
+- **TRAILER**  
+  Anhänger.
+
+- **TRAM**  
+  Straßenbahn.
+
+- **TROLLEY_BUS**  
+  O-Bus (Oberleitungsbus).
+
+- **TWO_WHEELED_VEHCLE**  
+  Zweirädriges Fahrzeug (unspezifisch).
+
+- **VAN**  
+  Van.
+
+- **VEHICLE_WITH_CARAVAN**  
+  Fahrzeug mit Wohnwagen (unspezifischer Typ).
+
+- **VEHICLE_WITH_CATALYTIC_CONVERTER**  
+  Fahrzeug mit Katalysator.
+
+- **VEHICLE_WITHOUT_CATALYTIC_CONVERTER**  
+  Fahrzeug ohne Katalysator.
+
+- **VEHICLE_WITH_TRAILER**  
+  Fahrzeug mit Anhänger (unspezifischer Typ).
+
+- **WITH_EVEN_NUMBERED_REGISTRATION_PLATES**  
+  Fahrzeug mit geradem Kennzeichen.
+
+- **WITH_ODD_NUMBERED_REGISTRATION_PLATES**  
+  Fahrzeug mit ungeradem Kennzeichen.
+
+- **UNKNOWN**  
+  Unbekannt.
+
+- **OTHER**  
+  Sonstige, nicht spezifizierte Fahrzeugtypen.
+
+#### ✅ Hinweise
+- Die Liste kombiniert **technische Fahrzeugkategorien** (z. B. M1, N1, N2, N3) mit **praktischen Anwendungsfällen** (Caravan, Trailer, Scooter).  
+- Sie kann für **Zugangsbeschränkungen, Optimierungen oder Verbote** in Kombination mit `AssignmentTypeEnum` verwendet werden.  
+
+
 ---
 ### 🔹locationDescriptor
 
