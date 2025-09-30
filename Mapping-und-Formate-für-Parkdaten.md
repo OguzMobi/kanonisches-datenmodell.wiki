@@ -653,7 +653,7 @@ Enumeration zur Beschreibung der **Treibstoffarten**, die ein Fahrzeug nutzt bzw
 - **OTHER**  
   Sonstige, nicht spezifizierte Treibstoffarten.
 
-#### ✅ Hinweise
+✅ Hinweise
 - Diese Enumeration deckt **klassische Kraftstoffe** (Diesel, Benzin, LPG), **moderne Alternativen** (Biodiesel, Ethanol, Wasserstoff) sowie **Elektro/Hybrid-Antriebe** ab.  
 - Sie wird oft in Verbindung mit `AssignmentTypeEnum` und `VehicleTypeEnum` genutzt, um **Zugangsregeln oder Einschränkungen** für Parkflächen oder Umweltzonen zu beschreiben.  
 ---
