@@ -471,7 +471,7 @@ Zugehörige Enums
   ]
 }
 ```
-#### 🔹 VehicleTypeEnum
+#### 🔹 VehicleTypeEnum (Optional)
 
 Enumeration zur Beschreibung der **Fahrzeugtypen**, für die ein Parkplatz, eine Regelung oder eine Einschränkung gilt.  
 
@@ -627,7 +627,7 @@ Enumeration zur Beschreibung der **Fahrzeugtypen**, für die ein Parkplatz, eine
 - Die Liste kombiniert **technische Fahrzeugkategorien** (z. B. M1, N1, N2, N3) mit **praktischen Anwendungsfällen** (Caravan, Trailer, Scooter).  
 - Sie kann für **Zugangsbeschränkungen, Optimierungen oder Verbote** in Kombination mit `AssignmentTypeEnum` verwendet werden.  
 ---
-#### 🔹 FuelTypeEnum
+#### 🔹 FuelTypeEnum (Optional)
 
 Enumeration zur Beschreibung der **Treibstoffarten**, die ein Fahrzeug nutzt bzw. die an einer Parkfläche oder Einrichtung (z. B. Tankstelle, Ladestation) berücksichtigt werden.  
 
@@ -693,7 +693,7 @@ Enumeration zur Beschreibung der **Treibstoffarten**, die ein Fahrzeug nutzt bzw
 - Diese Enumeration deckt **klassische Kraftstoffe** (Diesel, Benzin, LPG), **moderne Alternativen** (Biodiesel, Ethanol, Wasserstoff) sowie **Elektro/Hybrid-Antriebe** ab.  
 - Sie wird oft in Verbindung mit `AssignmentTypeEnum` und `VehicleTypeEnum` genutzt, um **Zugangsregeln oder Einschränkungen** für Parkflächen oder Umweltzonen zu beschreiben.  
 ---
-#### 🔹 UserTypeEnum
+#### 🔹 UserTypeEnum (Optional)
 
 Enumeration zur Beschreibung der **Nutzertypen**, für die eine Parkfläche, Ausrüstung oder ein Service vorgesehen oder eingeschränkt ist.  
 
@@ -813,7 +813,7 @@ Enumeration zur Beschreibung der **Nutzertypen**, für die eine Parkfläche, Aus
 - Diese Enumeration erlaubt die **gezielte Einschränkung oder Freigabe von Parkflächen** für bestimmte Nutzergruppen.  
 - Sie wird häufig in Kombination mit `AssignmentTypeEnum`, `VehicleTypeEnum` und `FuelTypeEnum` verwendet, um **präzise Zugangsregeln** festzulegen.  
 ---
-#### 🔹 availableSpaces
+#### 🔹 availableSpaces (Optional)
 
 Dieses Feld gibt die **Gesamtzahl der aktuell freien Stellplätze** innerhalb einer Parkfläche für eine bestimmte Zuweisung (Assignment) an, z. B. für LKW oder bestimmte Nutzergruppen.  
 
@@ -830,7 +830,7 @@ Es darf **nicht** genutzt werden, wenn ein einzelner Stellplatz beschrieben wird
 {"availableSpaces": null}
 ```
 ---
-### 🔹locationDescriptor
+### 🔹locationDescriptor (Optional)
 
 Dieses Feld enthält eine **ergänzende, menschenlesbare Beschreibung des Standorts** der Parkfläche. Es dient als Zusatzinformation, die über die reine Adresse oder Geokoordinaten hinausgeht (z. B. „gegenüber dem Hauptbahnhof“, „neben Gebäude A der Universität“). Wenn die Quelle diese Information nicht bereitstellt, bleibt der Wert `null`.  
 
@@ -847,7 +847,7 @@ Dieses Feld enthält eine **ergänzende, menschenlesbare Beschreibung des Stando
 {"locationDescriptor": null}
 ```
 ---
-### 🔹specificAccessInformation
+### 🔹specificAccessInformation (Optional)
 
 Dieses Feld enthält **Informationen zu einem spezifischen Zugangspunkt** (Einfahrt oder Ausfahrt) der Parkfläche in menschenlesbarer Form. Es wird verwendet, um z. B. die Straße oder den Bereich zu beschreiben, an dem sich der jeweilige Zugang befindet. Wenn keine Quelle diese Information bereitstellt, ansonsten bleibt die Liste leer `[]`.  
 
@@ -864,7 +864,7 @@ Dieses Feld enthält **Informationen zu einem spezifischen Zugangspunkt** (Einfa
 {"specificAccessInformation": []}
 ```
 ---
-### 🔹level
+### 🔹level (Optional)
 
 Dieses Feld gibt das **Stockwerk** oder die **Ebene** der Parkfläche an.  
 - `0` = Erdgeschoss  
@@ -886,7 +886,7 @@ Alternativ kann es auch die erste Ebene eines gesamten Parkplatzes angeben, z.�
 {"level": null}
 ```
 ---
-### 🔹roadNumber
+### 🔹roadNumber (Optional)
 
 Dieses Feld enthält die **Straßennummer**, wie sie von der Straßenbehörde vergeben wurde. Es dient der eindeutigen Identifikation der Straße, an der sich die Parkfläche befindet. Wenn keine Quelle diese Information bereitstellt, bleibt der Wert `null`.  
 
@@ -903,7 +903,7 @@ Dieses Feld enthält die **Straßennummer**, wie sie von der Straßenbehörde ve
 {"roadNumber": null}
 ```
 ---
-### 🔹roadName
+### 🔹roadName (Optional)
 
 Dieses Feld enthält den **Namen der Straße**, an der sich die Parkfläche befindet. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt der Wert `null`.  
 
@@ -920,7 +920,7 @@ Dieses Feld enthält den **Namen der Straße**, an der sich die Parkfläche befi
 {"roadName": null}
 ```
 ---
-### 🔹dimension
+### 🔹dimension (Optional)
 
 Dieses Feld enthält **Maße der Parkfläche** in Form von Breite, Länge oder Höhe. Die Angaben dienen der **Abbildung der räumlichen Dimensionen** und müssen nicht unbedingt der tatsächlichen Quadratmeterzahl entsprechen, z. B. bei mehrstöckigen Gebäuden oder wenn bestimmte Zonen nicht zur Gesamtfläche zählen. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt der Wert `null`.  
 
@@ -937,15 +937,15 @@ Dieses Feld enthält **Maße der Parkfläche** in Form von Breite, Länge oder H
 {"dimension": null}
 ```
 ---
-### 🔹coordinatesForDisplay
+### 🔹coordinatesForDisplay (Pflicht)
 
-Dieses Feld enthält die **Koordinaten**, die zur Darstellung der Parkfläche auf Karten oder in Benutzeroberflächen verwendet werden. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt der Wert `null`.  
+Dieses Feld enthält die **Koordinaten**, die zur Darstellung der Parkfläche auf Karten oder in Benutzeroberflächen verwendet werden. 
 
 coordinatesForDisplay enthält `geometry`
  
-#### 🔹geometry
+#### 🔹geometry (Pflicht)
 
-Dieses Feld enthält die **geometrische Darstellung** der Parkfläche. Es kann verschiedene Geometrietypen abbilden, z. B. einen **Punkt**, ein **Polygon** oder eine **Fläche**. Die Geometrie wird verwendet, um die exakten räumlichen Grenzen der Parkfläche in Karten und GIS-Systemen darzustellen. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt der Wert `null`.  
+Dieses Feld enthält die **geometrische Darstellung** der Parkfläche. Es kann verschiedene Geometrietypen abbilden, z. B. einen **Punkt**, ein **Polygon** oder eine **Fläche**. Die Geometrie wird verwendet, um die exakten räumlichen Grenzen der Parkfläche in Karten und GIS-Systemen darzustellen.  
 
 **Typ:** `Geometry`  
 
@@ -960,7 +960,7 @@ Dieses Feld enthält die **geometrische Darstellung** der Parkfläche. Es kann v
 {"geometry": null}
 ```
 ---
-#### 🔹srid
+#### 🔹srid (Pflicht)
 
 Dieses Feld gibt das **Koordinatensystem** der Geometrie an. Es wird als **EPSG-Code** gespeichert und definiert, wie die Koordinaten interpretiert werden. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt der Wert `null`.  
 
@@ -982,7 +982,7 @@ Weitere Codes und Informationen: [https://epsg.io](https://epsg.io/?q=3857)
 {"srid": null}
 ```
 ---
-### 🔹time
+### 🔹time (Pflicht)
 
 Dieses Feld beschreibt den **zeitlichen Gültigkeitsbezug** eines Datensatzes und legt fest, **wann die Informationen gültig sind**.  
 
