@@ -1,4 +1,4 @@
-## Begriffsabgrenzung Parkraumtypen
+# Begriffsabgrenzung Parkraumtypen
 
 **CarPark** = Gesamteinrichtung / Container-Begriff  
 **OnStreetParking** = Stellplätze im Straßenraum  
