@@ -31,7 +31,7 @@ Meist ein freies Gelände (nicht überdacht, keine mehrstöckige Struktur).
 ---
 
 ### ⚠️Hinweis
-Wenn ein Parkplatz eine Kennzeichnung und somit eine „Vermarktung“ besitzt, z. B. P+R oder P+D, ist es ein CarPark.  
+Wenn ein Parkplatz eine Kennzeichnung und somit eine „Vermarktung“ besitzt, z. B. *P+R* oder *P+D*, ist es ein CarPark.  
 
 ---
 
