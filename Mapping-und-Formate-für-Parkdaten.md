@@ -1,6 +1,6 @@
 # Mobidp – Das kanonische Datenmodell
 
-### 🔹@type
+### 🔹@type (Pflicht)
 `"ParkingSite$Bean"` ist **immer** zu setzen.
 
 **Beispiel:**
@@ -9,7 +9,7 @@
 ```
 ---
 
-### 🔹description
+### 🔹description (Optional)
 Dieses Feld ist **optional**.  
 Es darf **nur gesetzt werden, wenn wirklich informative Ergänzungen** zum Datensatz vorhanden sind.  
 `description` darf **nicht redundant** zu `name` oder anderen Feldern sein (also **kein** `{"description": "Parkhaus Aegidii"}` wenn `name = "Parkhaus Aegidii"`).
@@ -25,7 +25,7 @@ Es darf **nur gesetzt werden, wenn wirklich informative Ergänzungen** zum Daten
 {"description": null}
 ```
 ---
-### 🔹 name
+### 🔹name (Optional)
 
 Das optionale Feld name [0..1] enthält – sofern vorhanden – den offiziellen, eindeutigen und menschenlesbaren Namen des Parkplatzes, Parkhauses oder Standortes; generische Bezeichnungen sind unzulässig, Redundanz zu description ist zu vermeiden.
 
@@ -40,7 +40,7 @@ Das optionale Feld name [0..1] enthält – sofern vorhanden – den offiziellen
 {"name": null}
 ```
 ---
-### 🔹publicationTime  
+### 🔹publicationTime (Pflicht) 
 Es enthält einen **Zeitpunkt im ISO-8601-Format** mit optionaler Zeitzone.  
 Wenn keine Zeitzone explizit angegeben ist, wird **UTC** als Standard angenommen.
 
@@ -59,7 +59,7 @@ Wenn keine Zeitzone explizit angegeben ist, wird **UTC** als Standard angenommen
 {"publicationTime": null}
 ```
 ---
-### 🔹externalId  
+### 🔹externalId (Pflicht) 
 Es dient als **eindeutiger Schlüssel** für den Datensatz und ermöglicht die **Identifikation** über verschiedene Systeme hinweg. Er sollte möglichst stabil bleiben (keine Änderungen bei trivialen Anpassungen). Hierbei sollte der Präfix immer der Name des mobidp-impoters sein, nach dem Stil: `"IMPORTER_NAME"- "Id_aus_der_Quelldatei"`  
 
 **Typ**  `String` 
@@ -79,7 +79,7 @@ Es dient als **eindeutiger Schlüssel** für den Datensatz und ermöglicht die *
 {"externalId": null}
 ```
 ---
-### 🔹externalVersion  
+### 🔹externalVersion (Pflicht) 
 
 Dieses Feld ist **optional**.  
 Es dient zur **Versionierung des externen Datensatzes** (z. B. wenn ein Importer oder die Quellschnittstelle für denselben Datensatz eine neue Version liefert). 
@@ -97,7 +97,7 @@ Es dient zur **Versionierung des externen Datensatzes** (z. B. wenn ein Importer
 {"externalVersion": null}
 ```
 ---
-### 🔹type  
+### 🔹type (Pflicht) 
 
 Dieses Feld beschreibt die **Art der Parkfläche** und dient zur Klassifikation. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt, ansonsten bleibt es `null`. Die möglichen Werte sind standardisiert und stammen aus einem festgelegten Enum (z. B. `"ON_STREET"`, `"CAR_PARK"`, `"OFF_STREET_PARKING_GROUND"`). Der Wert muss **eindeutig zur Parkplatzart passen** und darf nicht frei erfunden werden. Für genauere Kategorisierung siehe Kapitel "Kategorisierung der Parkplatz- Arten" 
 
@@ -114,7 +114,7 @@ Dieses Feld beschreibt die **Art der Parkfläche** und dient zur Klassifikation.
 {"type": null}
 ```
 ---
-#### 🔹 ParkingSiteTypeEnum
+#### 🔹 ParkingSiteTypeEnum (Pflicht)
 
 Enumeration zur Beschreibung der **Art einer Parkfläche**. Sie dient der Klassifikation, z. B. für die Zuordnung von Services, Optimierungen oder Einschränkungen.  
 
@@ -151,7 +151,7 @@ Enumeration zur Beschreibung der **Art einer Parkfläche**. Sie dient der Klassi
 - Wird häufig zusammen mit `equipmentAndServices`, `security` oder `tariffDescription` genutzt, um **kontextbezogene Informationen** bereitzustellen.
 
 ---
-### 🔹equipmentAndServices
+### 🔹equipmentAndServices (Optional)
 
 Dieses Feld beschreibt die Ausstattung und Services, die an der Parkfläche verfügbar sind, in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Informationen bereitstellt; ansonsten bleibt die Liste leer `[]`. Der Text sollte klar und präzise angeben, welche Einrichtungen oder Dienstleistungen vorhanden sind (z. B. Ladestationen, WC, Fahrradständer, überdachte Parkplätze) und keine codierten Werte oder Enums enthalten.
 
@@ -168,7 +168,7 @@ Dieses Feld beschreibt die Ausstattung und Services, die an der Parkfläche verf
 {"equipmentAndServices": []}
 ```
 ---
-### 🔹security
+### 🔹security (Optional)
 
 Dieses Feld beschreibt die **Sicherheitsaspekte**, die an der Parkfläche vorhanden sind, in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Informationen bereitstellt; ansonsten bleibt die Liste leer `[]`. Der Text sollte **klar und präzise** angeben, welche Sicherheitsvorkehrungen vorhanden sind (z. B. Videoüberwachung, Schranken, Wachpersonal) und keine codierten Werte oder Enums enthalten.
 
@@ -185,7 +185,7 @@ Dieses Feld beschreibt die **Sicherheitsaspekte**, die an der Parkfläche vorhan
 {"security": []}
 ```
 ---
-### 🔹openingTimesDescription
+### 🔹openingTimesDescription (Optional)
 
 Dieses Feld beschreibt die Öffnungszeiten der Parkfläche in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Informationen bereitstellt; ansonsten bleibt die Liste leer `[]`. Der Text sollte klar und präzise angeben, wann die Parkfläche geöffnet ist (z. B. „Mo-Fr 08:00–17:00“, „24/7“, „nur nach Vereinbarung“) und keine codierten Werte oder Enums enthalten. Bitte an die Vorgaben von OSM halten https://wiki.openstreetmap.org/wiki/Key:opening_hours 
 
@@ -206,7 +206,7 @@ Für strukturierte Angaben können die **OpenStreetMap-Notation für Öffnungsze
 {"openingTimesDescription": []}
 ```
 ---
-### 🔹isOpenNow
+### 🔹isOpenNow (Optional)
 
 Dieses Feld gibt an, ob die **Parkfläche aktuell geöffnet** ist. Der Wert ist `true`, wenn die Parkfläche zum Zeitpunkt der Abfrage geöffnet ist, und `false`, wenn sie geschlossen ist. Wenn keine Information vorliegt, bleibt der Wert `null`.  
 
@@ -225,7 +225,7 @@ Dieses Feld gibt an, ob die **Parkfläche aktuell geöffnet** ist. Der Wert ist 
 {"isOpenNow": null }
 ```
 ---
-### 🔹temporaryClosed
+### 🔹temporaryClosed (Optional) 
 
 Dieses Feld gibt an, ob die **Parkfläche vorübergehend geschlossen** ist – unabhängig von den regulären Öffnungszeiten. Der Wert ist `true`, wenn die Parkfläche beispielsweise wegen Wartung oder Bauarbeiten geschlossen ist, und `false`, wenn sie normal verfügbar ist.
 
@@ -242,7 +242,7 @@ Dieses Feld gibt an, ob die **Parkfläche vorübergehend geschlossen** ist – u
 {"temporaryClosed": null}
 ```
 ---
-### 🔹operatorInformation
+### 🔹operatorInformation (Optional)
 
 Dieses Feld enthält **Informationen über den Betreiber** der Parkfläche in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Informationen bereitstellt; ansonsten bleibt die Liste leer `[]`. 
 
@@ -259,7 +259,7 @@ Dieses Feld enthält **Informationen über den Betreiber** der Parkfläche in fr
 {"operatorInformation": []}
 ```
 ---
-### 🔹tariffDescription
+### 🔹tariffDescription (Optional)
 
 Dieses Feld beschreibt die **Parkgebühren** der Parkfläche in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Informationen bereitstellt; ansonsten bleibt die Liste leer `[]`. Der Text sollte **klar und präzise** angeben, welche Tarife gelten (z. B. „2 € pro Stunde“, „kostenlos am Wochenende“). 
 
@@ -276,7 +276,7 @@ Dieses Feld beschreibt die **Parkgebühren** der Parkfläche in freier, natürli
 {"tariffDescription": []}
 ```
 ---
-### 🔹freeParking
+### 🔹freeParking (Optional)
 
 Dieses Feld gibt an, ob die **Parkfläche kostenfrei** ist. Der Wert ist `true`, wenn das Parken an diesem Standort kostenlos ist, und `false`, wenn Gebühren erhoben werden. Wenn keine Information vorliegt, bleibt der Wert `null`. 
 
@@ -293,7 +293,7 @@ Dieses Feld gibt an, ob die **Parkfläche kostenfrei** ist. Der Wert ist `true`,
 {"freeParking": null}
 ```
 ---
-### 🔹zoneDescription
+### 🔹zoneDescription (Optional)
 
 Dieses Feld beschreibt eine **spezifische Zone**, zu der die Parkfläche gehört, in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt die Liste leer `[]`. Typische Beispiele sind Tarifzonen, Bewirtschaftungszonen oder städtische Parkzonen. Sie kann ebenfalls wie in Beispiel 2 formatiert dargestellt werden.
 
@@ -310,7 +310,7 @@ Dieses Feld beschreibt eine **spezifische Zone**, zu der die Parkfläche gehört
 {"zoneDescription": []}
 ```
 ---
-### 🔹urlLinkAddress
+### 🔹urlLinkAddress (Optional)
 
 Dieses Feld enthält eine **URL-Adresse**, die auf eine Internetressource verweist, von der weitere relevante Informationen zur Parkfläche abgerufen werden können. Es wird nur gesetzt, wenn die Quelle eine gültige URL bereitstellt; ansonsten bleibt der Wert `null`. 
 
@@ -327,7 +327,7 @@ Dieses Feld enthält eine **URL-Adresse**, die auf eine Internetressource verwei
 {"urlLinkAddress": null}
 ```
 ---
-### 🔹maximumParkingDuration
+### 🔹maximumParkingDuration (Optional)
 
 Dieses Feld gibt die **maximale Parkdauer** an, die an der Parkfläche erlaubt ist. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt der Wert `null`. 
 
@@ -349,7 +349,7 @@ Die Dauer wird im **ISO-8601-Format** angegeben, zum Beispiel:
 {"maximumParkingDuration": null} 
 ```
 ---
-### 🔹numberOfSpaces
+### 🔹numberOfSpaces (Optional)
 
 Dieses Feld gibt die **Gesamtanzahl der Parkplätze** an, die an der Parkfläche verfügbar sind. Geschlossene Stellplätze (z. B. wegen Wartung oder Bauarbeiten) sind dabei **nicht enthalten**. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt der Wert `null`.
 
@@ -363,7 +363,7 @@ Dieses Feld gibt die **Gesamtanzahl der Parkplätze** an, die an der Parkfläche
 {"numberOfSpaces": null}
 ```
 ---
-### 🔹availableSpaces
+### 🔹availableSpaces (Optional)
 
 Dieses Feld gibt die **aktuell freien Stellplätze** an, die an der Parkfläche verfügbar sind. Es beschreibt also die Anzahl der **momentan unbesetzten Parkplätze**. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt der Wert `null`. Der Wert ist **dynamisch** und kann sich in **Echtzeit** ändern.
 
@@ -380,7 +380,7 @@ Dieses Feld gibt die **aktuell freien Stellplätze** an, die an der Parkfläche 
 {"availableSpaces": null}
 ```
 ---
-### 🔹id
+### 🔹id (Pflicht)
 
 Dieses Feld enthält den **eindeutigen Identifikator** der Parkfläche (Rohdatei). Es wird automatisch vergeben und dient dazu, die Parkfläche in Datensätzen eindeutig zu referenzieren. Der Wert darf **nicht null** sein und sollte für jede Parkfläche einzigartig sein.  
 
@@ -394,7 +394,7 @@ Dieses Feld enthält den **eindeutigen Identifikator** der Parkfläche (Rohdatei
 {"id": "DE-TH-073021"}
 ```
 ---
-### 🔹occupancyTrend
+### 🔹occupancyTrend (Optional)
 
 Dieses Feld beschreibt den **Trend der Belegung** der Parkplätze an der Parkfläche. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt der Wert `null`. 
 
@@ -420,7 +420,7 @@ Die möglichen Werte stammen aus einem **Enum `ParkingOccupancyTrendEnum`**, zum
 {"occupancyTrend": null}
 ```
 ---
-### 🔹assignedFor
+### 🔹assignedFor (Optional)
 
 Dieses Feld gibt an, ob die Zuweisung der Parkfläche **einschließend, ausschließlich, optimiert oder verboten** ist. Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt die Liste leer `[]`.  
 
