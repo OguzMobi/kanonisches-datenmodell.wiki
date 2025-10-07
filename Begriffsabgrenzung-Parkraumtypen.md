@@ -6,7 +6,7 @@
 
 ---
 
-### CarPark
+### 🔹CarPark
 Übergeordneter Begriff für eine Parkeinrichtung, meist baulich oder organisatorisch als Ganzes betrachtet.  
 Ein CarPark kann wiederum verschiedene Typen enthalten: Parkhaus, Tiefgarage, OffStreetParkingGround usw.  
 
@@ -14,7 +14,7 @@ Ein CarPark kann wiederum verschiedene Typen enthalten: Parkhaus, Tiefgarage, Of
 
 ---
 
-### OnStreetParking
+### 🔹OnStreetParking
 Parken entlang der Straße, also Stellplätze am Fahrbahnrand oder in gekennzeichneten Parkbuchten direkt an der Straße.  
 Typisch sind Kurzzeitparkplätze, Parkscheinautomaten, Anwohnerparken.  
 
@@ -22,7 +22,7 @@ Typisch sind Kurzzeitparkplätze, Parkscheinautomaten, Anwohnerparken.
 
 ---
 
-### OffStreetParkingGround
+### 🔹OffStreetParkingGround
 Ein ebenerdiger Parkplatz abseits der Straße, nicht im Straßenraum integriert.  
 Meist ein freies Gelände (nicht überdacht, keine mehrstöckige Struktur).  
 
@@ -35,7 +35,7 @@ Wenn ein Parkplatz eine Kennzeichnung und somit eine „Vermarktung“ besitzt, 
 
 ---
 
-### Weitere Typen
+### 🔹Weitere Typen
 - **RestArea** = Raststätte/Autohof mit Service (Tankstelle, Gastronomie, Toiletten)  
 - **MotorwayParking** = Parkplatz entlang der Autobahn, oft ohne oder mit minimaler Infrastruktur  
 - **TemporaryParking** = zeitlich begrenzter / provisorischer Parkplatz  
