@@ -47,3 +47,6 @@
 | → `systemTime`              | ⭕ Optional                       | DateTime                             | —                                                                           | Erstellungszeitpunkt des Datensatzes.                  |
 | → `expiryTime`              | ⭕ Optional                       | DateTime                             | ≥ `endTime` oder > `startTime`                                              | Verfallszeitpunkt.                                     |
 | → `deletionTime`            | ⭕ Optional                       | DateTime                             | —                                                                           | Zeitpunkt der Löschung / Deaktivierung.                |
+
+
+<img width="1325" height="1146" alt="image" src="https://github.com/user-attachments/assets/b6a3a750-f8d7-4e09-a820-9de13b4e9e3f" />
