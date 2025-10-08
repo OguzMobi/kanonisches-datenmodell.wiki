@@ -1024,7 +1024,7 @@ Zusätzliche Zeitpunkte:
     "exceptionPeriods": [{"start": "2025-09-30T10:00:00Z", "end": "2025-09-30T10:30:00Z"}],
     "systemTime": "2025-09-29T12:00:00Z",
     "expiryTime": "2025-10-02T08:00:00Z",
-    "deletionTime" null
+    "deletionTime": null
   }
 }
 ```
