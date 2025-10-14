@@ -79,7 +79,7 @@ Es dient als **eindeutiger Schlüssel** für den Datensatz und ermöglicht die *
 {"externalId": null}
 ```
 ---
-### 🔹externalVersion (Pflicht) 
+### 🔹externalVersion (Optional) 
 
 Dieses Feld ist **optional**.  
 Es dient zur **Versionierung des externen Datensatzes** (z. B. wenn ein Importer oder die Quellschnittstelle für denselben Datensatz eine neue Version liefert). 
