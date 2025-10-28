@@ -832,11 +832,14 @@ Es darf **nicht** genutzt werden, wenn ein einzelner Stellplatz beschrieben wird
 ---
 ### 🔹locationDescriptor (Optional)
 
-Dieses Feld enthält eine **ergänzende, menschenlesbare Beschreibung des Standorts** der Parkfläche. Es dient als Zusatzinformation, die über die reine Adresse oder Geokoordinaten hinausgeht (z. B. „gegenüber dem Hauptbahnhof“, „neben Gebäude A der Universität“). Wenn die Quelle diese Information nicht bereitstellt, bleibt der Wert `null`.  
+Dieses Feld enthält eine **ergänzende, menschenlesbare Beschreibung des Standorts** der Parkfläche. Die komplette Adresse des Standortes kann hier notiert werden. Zusätzlich kann es als Zusatzinformation dienen, die über die reine Adresse oder Geokoordinaten hinausgeht (z. B. „gegenüber dem Hauptbahnhof“, „neben Gebäude A der Universität“). Wenn die Quelle diese Information nicht bereitstellt, bleibt der Wert `null`.  
 
 **Typ:** `String`  
 
 **Beispiele:**  
+```json
+{"locationDescriptor": "Mauerfeldchen 25, 52146 Würselen"}
+```
 ```json
 {"locationDescriptor": "Gegenüber dem Hauptbahnhof, Eingang Süd"}
 ```
