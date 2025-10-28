@@ -459,17 +459,17 @@ Zugehörige Enums
 
 ⚠️ Hinweis: Dieses Feld **soll nur in Verbindung mit `typeOfAssignment` = `OPTIMISED_FOR`, `ONLY_FOR` oder `ALLOWED_FOR`** verwendet werden und **nicht für einzelne Stellplätze**. 
 
-**Zusammenfassendes Beispiel:*
+*Zusammenfassendes Beispiel:*
 
 ```json
 {"assignedFor": [
         {
-            "typeOfAssignment": "ONLY_FOR",
-            "vehicleType": null,
-            "fuelType": null,
-            "user": "DISABLED",
-            "additionalAssignment": null,
-            "availableSpaces": 1
+            "typeOfAssignment": "ALLOWED_FOR",
+            "vehicleType": CAR,
+            "fuelType": BATTERY,
+            "user": "ALL_USERS",
+            "additionalAssignment": "22 Plätze",
+            "availableSpaces": 
         }
   ]
 }
