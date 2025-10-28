@@ -267,7 +267,7 @@ Dieses Feld beschreibt die **Parkgebühren** der Parkfläche in freier, natürli
 
 **Beispiele:**  
 ```json
-{"tariffDescription": ["2 € pro Stunde, max. 10 € pro Tag"]}
+{"tariffDescription": ["Park-Tarif – 1. – 2. Std.: 2,00 € / 60 Min. ab 3. Std.: 1,50 € / 60 Min."]}
 ```
 ```json
 {"tariffDescription": ["Kostenlos am Wochenende"]}
