@@ -454,7 +454,7 @@ Zugehörige Enums
 - `FuelTypeEnum` – beschreibt den Treibstofftyp, z. B. „ALL“, „PETROL“, „BATTERY“.
 
 
-- `additionalAssignment` - Dieses Feld beschreibt eine **zusätzliche Zuweisung** der Parkfläche in freier, natürlicher Sprache. Hier können zusätzliche Hinweise oder Einschränkungen angegeben werden, die nicht durch `assignedFor` und `typeOfAssignment` abgedeckt sind. Zum Beispiel: „Reserviert für Veranstaltungen am Wochenende“ oder „Zusätzliche Plätze für Elektrofahrzeuge während der Messe“.  
+- `additionalAssignment` - Dieses Feld beschreibt eine **zusätzliche Zuweisung** der Parkfläche in freier, natürlicher Sprache. Hier können zusätzliche Hinweise oder Einschränkungen angegeben werden, die nicht durch `assignedFor` und `typeOfAssignment` abgedeckt sind. Zum Beispiel: „Reserviert für Veranstaltungen am Wochenende“ oder „Zusätzliche Plätze für Elektrofahrzeuge während der Messe“. Des Weiteren können hier auch statische Parkplatzdaten festgehalten werden.
 - `availableSpaces` - Dieses Feld gibt die **aktuell freien Stellplätze** innerhalb des Parkplatzes für die angegebene Zuweisung an (z. B. für LKWs). Es wird nur gesetzt, wenn die Quelle diese Information bereitstellt; ansonsten bleibt der Wert `null`.  
 
 ⚠️ Hinweis: Dieses Feld **soll nur in Verbindung mit `typeOfAssignment` = `OPTIMISED_FOR`, `ONLY_FOR` oder `ALLOWED_FOR`** verwendet werden und **nicht für einzelne Stellplätze**. 
