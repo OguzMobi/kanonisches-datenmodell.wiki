@@ -465,8 +465,8 @@ Zugehörige Enums
 {"assignedFor": [
         {
             "typeOfAssignment": "ALLOWED_FOR",
-            "vehicleType": CAR,
-            "fuelType": BATTERY,
+            "vehicleType": "CAR",
+            "fuelType": "BATTERY",
             "user": "ALL_USERS",
             "additionalAssignment": "22 Plätze",
             "availableSpaces": 
