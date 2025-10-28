@@ -304,6 +304,9 @@ Dieses Feld beschreibt eine **spezifische Zone**, zu der die Parkfläche gehört
 {"zoneDescription": ["Innenstadt Tarifzone A"]}
 ```
 ```json
+{"zoneDescription": ["24-Stunden-Tarif: Max. 9,00 €"]}
+```
+```json
 {"zoneDescription": ["de:05124:11313", "Wuppertal Sonnborn Bf", "Wuppertal"]}
 ```
 ```json
