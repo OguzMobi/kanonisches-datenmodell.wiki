@@ -27,7 +27,7 @@ Es darf **nur gesetzt werden, wenn wirklich informative Ergänzungen** zum Daten
 ---
 ### 🔹name (Optional)
 
-Das optionale Feld name [0..1] enthält – sofern vorhanden – den offiziellen, eindeutigen und menschenlesbaren Namen des Parkplatzes, Parkhauses oder Standortes; generische Bezeichnungen sind unzulässig, Redundanz zu description ist zu vermeiden.
+Das optionale Feld name enthält – sofern vorhanden – den offiziellen, eindeutigen und menschenlesbaren Namen des Parkplatzes, Parkhauses oder Standortes; generische Bezeichnungen sind unzulässig, Redundanz zu description ist zu vermeiden.
 
 **Typ:** `String`
 
