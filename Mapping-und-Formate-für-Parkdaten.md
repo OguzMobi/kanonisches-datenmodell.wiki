@@ -187,7 +187,7 @@ Dieses Feld beschreibt die **Sicherheitsaspekte**, die an der Parkfläche vorhan
 ---
 ### 🔹openingTimesDescription (Optional)
 
-Dieses Feld beschreibt die Öffnungszeiten der Parkfläche in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Informationen bereitstellt; ansonsten bleibt die Liste leer `[]`. Der Text sollte klar und präzise angeben, wann die Parkfläche geöffnet ist (z. B. „Mo-Fr 08:00–17:00“, „24/7“, „nur nach Vereinbarung“) und keine codierten Werte oder Enums enthalten. Bitte an die Vorgaben von OSM halten https://wiki.openstreetmap.org/wiki/Key:opening_hours 
+Dieses Feld beschreibt die Öffnungszeiten der Parkfläche in freier, natürlicher Sprache. Es wird nur gesetzt, wenn die Quelle diese Informationen bereitstellt; ansonsten bleibt die Liste leer `[]`. Der Text sollte klar und präzise angeben, wann die Parkfläche geöffnet ist (z. B. „Mo-Fr 08:00–17:00“, „24/7“, „nur nach Vereinbarung“) und keine codierten Werte oder Enums enthalten. Bitte an die Vorgaben von OSM halten https://wiki.openstreetmap.org/wiki/Key:opening_hours .
 
 Für strukturierte Angaben können die **OpenStreetMap-Notation für Öffnungszeiten** und **ISO-8601-Zeitangaben** herangezogen werden, zum Beispiel:  
 - `Mo-Fr 08:00-17:00` = Montag bis Freitag von 08:00 bis 17:00 Uhr  
