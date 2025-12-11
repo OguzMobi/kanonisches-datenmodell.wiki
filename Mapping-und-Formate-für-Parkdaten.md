@@ -465,8 +465,8 @@ Zugehörige Enums
             "vehicleType": "CAR",
             "fuelType": "BATTERY",
             "user": "ALL_USERS",
-            "additionalAssignment": "22 Plätze",
-            "availableSpaces": 
+            "additionalAssignment": "Reserviert für Veranstaltungen am Wochenende",
+            "availableSpaces": 22
         }
   ]
 }
